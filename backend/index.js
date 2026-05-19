@@ -12,7 +12,7 @@ app.use(express.json());
    DB CONNECTION
 ================================ */
 const client = new MongoClient(
-  "mongodb+srv://jbehera5107_db_user:Jitu%402004@cluster0.jmy2urs.mongodb.net/?appName=Cluster0"
+  "mongodb+srv://jbehera5107_db_user:Jitu%40012004@cluster0.kpsqg2y.mongodb.net/campusDashboard?retryWrites=true&w=majority&appName=Cluster0"
 );
 
 let db;
